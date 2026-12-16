@@ -139,16 +139,73 @@ footer p {
     margin: 0;
 }
 
-button {
-    background-color: #474c91;
-    color: #fff;
-    border: none;
-    padding: 10px 15px;
+button,
+.button {
+    align-items: center;
+    background: #fff;
+    border: 2px solid #474c91;
+    border-radius: 999px;
+    color: #474c91;
     cursor: pointer;
+    display: inline-flex;
     font-size: 16px;
-    border-radius: 5px;
+    font-weight: 700;
+    justify-content: center;
+    min-height: 44px;
+    padding: 10px 18px;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-button:hover {
-    background-color: #5a60b0;
+button:hover,
+.button:hover {
+    background: #474c91;
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgb(42 52 100 / 20%);
+}
+
+button:focus-visible,
+.button:focus-visible {
+    outline: 3px solid #ffcf70;
+    outline-offset: 3px;
+}
+
+button:active,
+.button:active {
+    transform: translateY(0);
+}
+
+button:disabled {
+    cursor: default;
+    opacity: 0.7;
+    transform: none;
+}
+
+#share {
+    background: #ffcf70;
+    border: 0;
+    color: #30335f;
+    margin: 16px auto 0;
+}
+
+#share:hover {
+    background: #ffe09c;
+    box-shadow: 0 6px 16px rgb(20 25 70 / 25%);
+}
+
+#share span {
+    margin-right: 7px;
+}
+
+.answer-button {
+    margin-top: 8px;
+}
+
+.answer-result {
+    background: #fff6da;
+    border-radius: 8px;
+    color: #30335f;
+    font-weight: 700;
+    margin-top: 12px;
+    padding: 10px 12px;
 }
