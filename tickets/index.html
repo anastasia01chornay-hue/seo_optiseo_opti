@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="style.css">
+    <title>Бронювання квитків</title>
+</head>
+<body>
+
+  
+    <a href="#main-content" class="skip-link">Перейти до основного вмісту</a>
+
+
+    <header>
+        <h1>Подія року: Концерт у вашому місті!</h1>
+        
+        <nav>
+            <ul>
+                <li><a href="#about-event">Про подію</a></li>
+                <li><a href="#tickets">Квитки</a></li>
+                <li><a href="#contact">Контакти</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main id="main-content">
+        
+       
+        <section id="about-event">
+            <h2>Про подію</h2>
+            <p>Приєднуйтесь до незабутнього концерту із зірками української 
+                сцени. Це подія,яку не можна пропустити! Насолоджуйтесь живою музикою,
+                неймовірною атмосферою та хорошим настроєм.
+            </p>
+            <p><strong>Дата:</strong> 15 грудня 2026 року</p>
+            <p><strong>Місце:</strong> Концертний зал "Україна", м. Київ</p>
+
+    <h3>Хто виступатиме на сцені:</h3>
+    <ul>
+        <li><strong>Океан Ельзи (Спеціальний гість)</strong> — легенди українського року з акустично-електричним сетом найкращих хітів за 30 років.</li>
+        <li><strong>KOLA</strong> — прониклива лірика, щирі емоції та пісні, які торкаються кожного серця («Біля серця», «Чи разом?»).</li>
+        <li><strong>YARMAK</strong> — драйвовий реп, потужний біт та зарядна енергетика, що підніме на ноги весь зал.</li>
+        <li><strong>DOROFEEVA</strong> — сучасна поп-музика, яскраві танцювальні постановки та головні треки з останніх альбомів.</li>
+    </ul>
+
+    <h3>Програма вечора:</h3>
+    <p>
+        <strong>18:00</strong> — відкриття дверей, робота фотозон та фудкортів.<br>
+        <strong>19:00</strong> — розігрів від DJ-резидента вечора.<br>
+        <strong>19:30 – 22:30</strong> — основна концертна програма, виступи хедлайнерів та спільний фінальний номер усіх артистів.
+    </p>
+
+        </section>
+
+       
+        <section id="tickets">
+            <h2>Квитки</h2>
+            <p>Виберіть тип квитка та заповніть форму бронювання:</p>
+            <form action="/submit-ticket" method="post">
+                 <label for="ticket-type">Тип квитка:</label>
+                <select id="ticket-type" name="ticket-type" required>
+                    <option value="standard">Стандартний - 500 грн</option>
+                    <option value="vip">VIP - 1000 грн</option>
+                </select>
+                 <label for="name">Ваше ім'я:</label>
+                <input type="text" id="name" name="name" placeholder="Ваше ім'я" required>
+                <label for="email">Електронна пошта:</label>
+                <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                <label for="phone">Номер телефону:</label>
+                <input type="tel" id="phone" name="phone" placeholder="+380123456789" required>
+                <button type="submit">Забронювати</button>
+                </form>
+        </section>
+
+       
+        <section id="contact">
+            <h2>Контакти</h2>
+            <p>Зв'яжіться з нами, якщо маєте запитання</p>
+            <address>
+                <p>Email: <a href="mailto:info@event.com">info@event.com</a></p>
+                <p>Телефон: <a href="tel:+380123456789">+380123456789</a></p>
+            </address>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Бронювання квитків. Всі права захищені.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
