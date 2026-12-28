@@ -51,13 +51,13 @@ main {
     padding: 0 20px;
 }
 
-main:has(img[src*="ілюзія"]) > h1,
-main:has(img[src*="ілюзія"]) > p,
-main:has(img[src*="ілюзія"]) > section {
+main:has(img[src*="illusion"]) > h1,
+main:has(img[src*="illusion"]) > p,
+main:has(img[src*="illusion"]) > section {
     grid-column: 1 / -1;
 }
 
-main > section:has(img[src*="ілюзія"]) img {
+main > section:has(img[src*="illusion"]) img {
     display: block;
     height: auto;
     margin: 0 auto 24px;
