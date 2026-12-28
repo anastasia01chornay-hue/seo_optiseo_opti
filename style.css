@@ -51,6 +51,20 @@ main {
     padding: 0 20px;
 }
 
+main:has(img[src*="ілюзія"]) > h1,
+main:has(img[src*="ілюзія"]) > p,
+main:has(img[src*="ілюзія"]) > section {
+    grid-column: 1 / -1;
+}
+
+main > section:has(img[src*="ілюзія"]) img {
+    display: block;
+    height: auto;
+    margin: 0 auto 24px;
+    max-width: 100%;
+    width: 700px;
+}
+
 .home-intro {
     grid-column: 1 / -1;
     padding: 12px 0;
